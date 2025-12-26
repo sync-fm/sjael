@@ -1,0 +1,3 @@
+{
+  "extends":"@sjael/typescript-config/base"
+}

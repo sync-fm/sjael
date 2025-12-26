@@ -5,9 +5,15 @@
   "private": true,
   "devDependencies": {
     "@types/bun": "latest",
-    "@sjael/typescript-config": "workspace:*"
+    "@sjael/typescript-config": "workspace:*",
+    "@sjael/fetch-sonics": "workspace:*"
   },
   "peerDependencies": {
     "typescript": "^5"
+  },
+  "dependencies": {
+    "@tailtag/yapper": "^0.0.1",
+    "node-web-audio-api": "^1.0.7",
+    "onnxruntime-node": "^1.23.2"
   }
 }

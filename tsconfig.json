@@ -1,0 +1,16 @@
+{
+  "references": [],
+  "include": [
+    "apps/**/*",
+    "packages/**/*"
+  ],
+  "compilerOptions": {
+    "types": ["bun"],
+    "composite": false,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "target": "esnext",
+    "strict": true,
+    "baseUrl": "."
+  }
+}

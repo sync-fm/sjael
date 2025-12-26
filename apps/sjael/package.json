@@ -1,0 +1,30 @@
+{
+  "name": "@syncfm/sjael",
+  "module": "index.ts",
+  "type": "module",
+  "private": false,
+  "publishConfig": {
+    "access": "public"
+  },
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "files": [
+    "./dist"
+  ],
+  "scripts": {
+    "build": "bun run build.ts && bunx tsc"
+  },
+  "dependencies": {
+    "@sjael/classifier": "workspace:*",
+    "@sjael/blocklist": "workspace:*"
+  },
+  "devDependencies": {
+    "@sjael/typescript-config": "workspace:*",
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
