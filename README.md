@@ -1,6 +1,6 @@
 # @syncfm/sjael
 
-(currently bun specific) - little library to help check if music / artists are real - or AI "artists"
+(currently bun specific) - little library to help check if music / artists are real - or made by AI "artists"
 Currently works in 2 ways:
 - (packages/classifier) - Using onnxruntime + SONICS model to classify the audio buffer if provided
 - (packages/blocklist) - Using community maintained lists of AI songs / artists etc. (More lists welcome <3)
